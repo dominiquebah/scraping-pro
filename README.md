@@ -344,3 +344,14 @@ Attendu hors réseau : `170 OK, 0 KO`.
 ## Licence
 
 MIT — voir `LICENSE`.
+
+---
+
+## À propos de l'auteur
+
+**Dominique BAH** — technicien polyvalent informatique & électricité, Bourg-en-Bresse (Ain, France).
+Systèmes, réseaux, maintenance, cybersécurité et installations électriques : comprendre le besoin, chercher la cause réelle, livrer une solution durable et vérifiable.
+
+- Site : <https://dominiquebah.fr>
+- Courriel : dominiquebah@orange.fr
+- Profil et autres dépôts : [github.com/dominiquebah](https://github.com/dominiquebah) — [osint-anon](https://github.com/dominiquebah/osint-anon) · [instagram-pro](https://github.com/dominiquebah/instagram-pro) · [facebook-pro](https://github.com/dominiquebah/facebook-pro)
