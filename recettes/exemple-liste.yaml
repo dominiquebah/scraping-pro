@@ -1,0 +1,26 @@
+# Recette d'exemple du skill scraping-pro : page de liste + blocs repetes.
+# Utilisable telle quelle avec `scraper.py crawl <url> --recette <ce fichier>`,
+# et c'est la recette rejouee par scripts/selftest.py.
+nom: exemple-liste
+description: "Page de liste avec blocs <article class=produit> et pagination par lien .next"
+genre: liste
+scope:
+  motifs: ["^https?://exemple\\.test/"]
+  exclusions: ["/compte/", "\\?print="]
+  profondeur: 2
+pagination:
+  type: lien
+  selecteur: "a.next"
+champs:
+  titre: {css: "h1"}
+  page: {xpath: "//title/text()"}
+  refs: {regex: "REF-[0-9]{4}", mode: liste, portee: texte}
+  fiches:
+    css: "article.produit"
+    multiple: true
+    champs:
+      nom: {css: "h2"}
+      prix: {css: ".prix"}
+      ref: {xpath: "./@data-ref"}
+      lien: {css: "a::attr(href)", absurl: true}
+      photo: {css: "img::attr(src)", absurl: true}
